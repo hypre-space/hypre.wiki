@@ -99,7 +99,7 @@
 
 1. T. Chartier, R.D. Falgout, V.E. Henson, J. Jones, T. Manteuffel, S. McCormick, J. Ruge, and P.S. Vassilevski, [Spectral AMGe (rhoAMGe)](pubs/UCRL_JC146369.pdf), SIAM J. Sci. Comput., 25 (2003), pp. 1-26. UCRL-JC-146369.
 
-1. E. Chow, [An Unstructured Multigrid Method Based on Geometric Smoothness](pubs/pubs/amg.pdf), Numer. Linear Algebra Appl., 10, (2003), pp. 401-421. UCRL-JC-145075.
+1. E. Chow, [An Unstructured Multigrid Method Based on Geometric Smoothness](pubs/amg.pdf), Numer. Linear Algebra Appl., 10, (2003), pp. 401-421. UCRL-JC-145075.
 
 1. E. Chow, T.A. Manteuffel, C. Tong, and B.K. Wallin, [Algebraic Elimination of Slide Surface Constraints in Implicit Structural Analysis](pubs/ale.pdf), Intern. J. Num. Meth. Engrg., 57 (2003), pp. 1129-1144. UCRL-JC-144528.
 
@@ -133,6 +133,6 @@
 
 1. E. Chow, A.J. Cleary, and R.D. Falgout, [Design of the hypre Preconditioner Library](pubs/hypre_paper.pdf), in Proc. of the SIAM Workshop on Object Oriented Methods for Inter-operable Scientific and Engineering Computing, Mike Henderson, Chris Anderson, and Steve Lyons, eds, Philadelphia, PA: 1998, SIAM. Workshop held at the IBM T.J. Watson Research Center, Yorktown Heights, NY, October 21-23, 1998. UCRL-JC-132025.
 
-1. A.J. Cleary, R.D. Falgout, V.E. Henson, and J.E. Jones, [Coarse-Grid Selection for Parallel Algebraic Multigrid](pubs/pubs/Pamg.pdf), in Proc. of the Fifth International Symposium on Solving Irregularly Structured Problems in Parallel, vol. 1457 of Lecture Notes in Computer Science, New York, 1998, Springer-Verlag, pp. 104-115. Held at Lawrence Berkeley National Laboratory, Berkeley, CA, August 9-11, 1998. UCRL-JC-130893.
+1. A.J. Cleary, R.D. Falgout, V.E. Henson, and J.E. Jones, [Coarse-Grid Selection for Parallel Algebraic Multigrid](pubs/Pamg.pdf), in Proc. of the Fifth International Symposium on Solving Irregularly Structured Problems in Parallel, vol. 1457 of Lecture Notes in Computer Science, New York, 1998, Springer-Verlag, pp. 104-115. Held at Lawrence Berkeley National Laboratory, Berkeley, CA, August 9-11, 1998. UCRL-JC-130893.
 
 1. S.F. Ashby and R.D. Falgout, [A Parallel Multigrid Preconditioned Conjugate Gradient Algorithm for Groundwater Flow Simulations](pubs/ashby_falgout_pfmg.pdf), Nuclear Science and Engineering, 124 (1996), pp. 145-159. UCRL-JC-122359.

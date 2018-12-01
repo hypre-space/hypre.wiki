@@ -10,5 +10,6 @@ Welcome to the hypre wiki!
 
 ### For Users and Collaborators
 
+* [Documentation](https://hypre.readthedocs.io/en/latest/)
 * Publications - TO DO
 * Citing hypre - TO DO

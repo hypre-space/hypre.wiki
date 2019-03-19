@@ -5,7 +5,7 @@ Welcome to the hypre wiki!
 
 * [Git Workflow](Git-Workflow)
 * [Testing](Testing)
-* Releases - TO DO
+* [Releases](Releases)
 * Coding Guidelines - TO DO
 
 ### For Users and Collaborators

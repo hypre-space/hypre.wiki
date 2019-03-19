@@ -9,7 +9,7 @@ Releases in hypre are assigned a number of the form MAJOR.MINOR.PATCH, where an 
 
 This approach is based loosely on [Semantic Versioning](http://semver.org/), but ultimately the decision about any particular release name is subjective and made on an individual basis by the hypre team. Some additional discussion on versioning can also be found in Issue1347 (TODO: Add this issue to github).
 
-### Creating New Releases (NOTE: Still working on defining the new github-based process)
+### Creating New Releases (NOTE: Still working on defining the new process)
 Creating a release roughly involves the following: informing the other developers; bumping the release number in a few places; testing and finalizing the code; and tagging. See checklist.txt for a detailed list of the steps involved. When all of the previous steps have been completed, use the mkdist script to create a release tar file corresponding to the release tag from the hypre repository. The script can be run from any directory, and the -help option will print usage information. For example, to create release file hypre-2.11.0.tar.gz from release tag v2.11.0, do the following:
 
 ```

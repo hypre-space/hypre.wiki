@@ -1,7 +1,11 @@
 
-1. A. Bienz, R.D. Falgout, W. Gropp, L.N. Olson, and J.B. Schroder, [Reducing Parallel Communication in Algebraic Multigrid Through Sparsification](pubs/sparsification-2016.pdf), SIAM J. Sci. Comput., (to appear). LLNL-JRNL-673388. [Supplimentary material](pubs/sparsification-2016-supplement.pdf).
+1. J.J. Brannick, F. Cao, K. Kahl, R.D. Falgout, and X. Hu, [Optimal interpolation and compatible relaxation in classical algebraic multigrid](pubs/opt-interp-2018-techreport.pdf), SIAM J. Sci. Comput., 40 (2018), pp.A1473-A1493. LLNL-JRNL-677036.
 
-1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, J.B. Schroder, and S. Vandewalle, [Multigrid Methods with Space-Time Concurrency](pubs/pit-mg-space-time-2015.pdf), (submitted). LLNL-JRNL-678572.
+1. C. Engwer, R.D. Falgout, and U.M. Yang, [Stencil computations for pde-based applications with examples from dune and hypre](pubs/engwer-falgout-yang-2017.pdf), Concurrency and Computation: Practice and Experience, 29 (2017). LLNL-JRNL-681537.
+
+1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, J.B. Schroder, and S. Vandewalle, [Multigrid Methods with Space-Time Concurrency](pubs/pit-mg-space-time-2017.pdf), Computing and Visualization in Science, 18 (2017), pp.123-143. LLNL-JRNL-678572.
+
+1. A. Bienz, R.D. Falgout, W. Gropp, L.N. Olson, and J.B. Schroder, [Reducing Parallel Communication in Algebraic Multigrid Through Sparsification](pubs/sparsification-2016.pdf), SIAM J. Sci. Comput., 38 (2016), pp.S332-S357. LLNL-JRNL-673388. [Supplimentary material](pubs/sparsification-2016-supplement.pdf).
 
 1. R. Bank, R. D. Falgout, T. Jones, T. A. Manteuffel, S. F. McCormick, and J. W. Ruge, [Algebraic Multigrid Domain and Range Decomposition (AMG-DD/AMG-RD)](pubs/AMGDD-2015.pdf), SIAM J. Sci. Comput., 37 (2015), pp.S113-S136. LLNL-JRNL-666751.
 

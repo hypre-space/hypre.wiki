@@ -9,11 +9,10 @@ Releases in hypre are assigned a number of the form MAJOR.MINOR.PATCH, where an 
 
 This approach is based loosely on [Semantic Versioning](http://semver.org/), but ultimately the decision about any particular release name is subjective and made on an individual basis by the hypre team. Some additional discussion on versioning can also be found in Issue1347 (TODO: Add this issue to github).
 
-### Creating New Releases (NOTE: Still working on defining the new process)
-Creating a release roughly involves the following: informing the other developers; bumping the release number in a few places; testing and finalizing the code; and tagging. The following checklist contains a more detailed list of the steps involved:
+### Creating New Releases
+Creating a release roughly involves the following: informing the other developers; bumping the release number in a few places; testing and finalizing the code; and tagging. First, create a GitHub issue titled "New hypre release {number}" to advise @Developers of the target release date and ask that master branch updates be avoided until it is complete. Also add the "releases" label to the issue. The following checklist (shown in raw markdown format) contains a detailed list of the remaining steps involved. Copy-and-paste it into the new GitHub release issue to be updated along the way.
 
 ```
-- [ ] Create a GitHub issue titled "New hypre release {number}" to advise @Developers of the target release date and ask that master branch updates be avoided until it is complete. Add the "releases" label to the issue and copy this checklist into the issue to be updated along the way.
 - [ ] [MAJOR] Initial documentation review meeting.
 - [ ] [MAJOR.MINOR] Update user and reference manuals.
 - [ ] [MAJOR] Final documentation review meeting.

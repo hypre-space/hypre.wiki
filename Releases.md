@@ -12,6 +12,7 @@ This approach is based loosely on [Semantic Versioning](http://semver.org/), but
 ### Creating New Releases (NOTE: Still working on defining the new process)
 Creating a release roughly involves the following: informing the other developers; bumping the release number in a few places; testing and finalizing the code; and tagging. The following checklist contains a more detailed list of the steps involved:
 
+```
 - [ ] Create a GitHub issue titled "New hypre release {number}" to advise @Developers of the target release date and ask that master branch updates be avoided until it is complete. Add the "releases" label to the issue and copy this checklist into the issue to be updated along the way.
 - [ ] [MAJOR] Initial documentation review meeting.
 - [ ] [MAJOR.MINOR] Update user and reference manuals.
@@ -30,6 +31,7 @@ Creating a release roughly involves the following: informing the other developer
 - [ ] On the CASC cluster, copy the GitHub release tar file to `/usr/casc/hypre`.
 - [ ] On the RZ, copy the GitHub tar file to `/usr/gapps/hypre` (for backup reasons).
 - [ ] Close the new release GitHub issue.
+```
 
 ### Creating New Test Releases (NOTE: Still working on this)
 Test releases can be useful prior to official releases. The mkdist script mentioned above can also be used to create a test release tar file for any SHA-1 hash in the repository graph (even nodes that live on branches). For example, to create a test release file for hash f8e1830 (you can use the short or long form here), do the following:

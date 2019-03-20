@@ -33,10 +33,9 @@ Creating a release roughly involves the following: informing the other developer
 ```
 
 ### Creating New Test Releases (NOTE: Still working on this)
-Test releases can be useful prior to official releases. The mkdist script mentioned above can also be used to create a test release tar file for any SHA-1 hash in the repository graph (even nodes that live on branches). For example, to create a test release file for hash f8e1830 (you can use the short or long form here), do the following:
+Test releases can sometimes be useful prior to official releases. Creating one basically involves tagging the repository with a special name that is generated via the git command `git describe --tags {SHA-1 reference}` where the "{SHA-1 reference}" is some specific git node (in short or long form) that can also be left blank (indicating the current node). The node can be on any branch in the repository. The name generated will look something like `v2.15.1-69-g562c29a` which refers to node `562c29a` (short name) and indicates that it is `69` commits since the previous release tag `v2.15.1`. This name can then be used to tag the node and create a test release as follows:
 
 ```
-~/hypre-dev/tools/mkdist f8e1830
+git tag -a 562c29a -m "Release v2.15.1-69-g562c29a"
+git push --tags
 ```
-
-With no argument, the script will use the latest SHA-1 hash on the master branch. Test releases may also be pushed to Github as described below to share it with outside developers.

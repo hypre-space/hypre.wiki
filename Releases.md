@@ -32,10 +32,10 @@ Creating a release roughly involves the following: informing the other developer
 - [ ] Close the new release GitHub issue.
 ```
 
-### Creating New Test Releases (NOTE: Still working on this)
-Test releases can sometimes be useful prior to official releases. Creating one basically involves tagging the repository with a special name that is generated via the git command `git describe --tags {SHA-1 reference}` where the "{SHA-1 reference}" is some specific git node (in short or long form) that can also be left blank (indicating the current node). The node can be on any branch in the repository. The name generated will look something like `v2.15.1-69-g562c29a` which refers to node `562c29a` (short name) and indicates that it is `69` commits since the previous release tag `v2.15.1`. This name can then be used to tag the node and create a test release as follows:
+### Creating New Test Releases
+Test releases can sometimes be useful prior to official releases. Creating one basically involves tagging the repository with a special name that is generated via the git command `git describe --tags {SHA-1 reference}` where the "{SHA-1 reference}" is some specific git node (in short or long form) that can also be left blank (indicating the current node). The node can be on any branch in the repository. The name generated will look something like `v2.15.1-69-g562c29a` which refers to node `562c29a` (short name) and indicates that it is `69` commits after the previous annotated tag `v2.15.1` (standard releases are marked with annotated tags via the '-a' option above). This name can then be used to tag the node and create a test release as follows:
 
 ```
-git tag -a 562c29a -m "Release v2.15.1-69-g562c29a"
+git tag 562c29a -m "Release v2.15.1-69-g562c29a"
 git push --tags
 ```

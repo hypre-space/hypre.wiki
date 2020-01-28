@@ -1,5 +1,13 @@
 
+1. Q.M. Bui, D. Osei-Kuffuor, N. Castelletto, and J.A. White, [A Scalable Multigrid Reduction Framework for Multiphase Poromechanics](https://arxiv.org/pdf/1904.05960.pdf), submitted.
+
+1. Q.M. Bui, L. Wang, and D. Osei-Kuffuor, [Algebraic Multigrid Preconditioners for Two-phase Flow in Porous Media with Phase Transitions](https://arxiv.org/pdf/1801.08464.pdf), Advances in Water Resources, 114 (2018), pp.19-28.
+
+1. J.A. White, N. Castelletto, S. Klevtsov, Q.M. Bui, D. Osei-Kuffuor, and H.A. Tchelepi, [A Two-Stage Preconditioner for Multiphase Poromechanics in Reservoir Simulation](https://arxiv.org/pdf/1812.05540.pdf), Computer Methods in Applied Mechanics and Engineering, 357 (2018).
+
 1. J.J. Brannick, F. Cao, K. Kahl, R.D. Falgout, and X. Hu, [Optimal interpolation and compatible relaxation in classical algebraic multigrid](pubs/opt-interp-2018-techreport.pdf), SIAM J. Sci. Comput., 40 (2018), pp.A1473-A1493. LLNL-JRNL-677036.
+
+1. L. Wang, D. Osei-Kuffuor, R.D. Falgout, I.D. Mishev, and J. Li, [Multigrid reduction for coupled flow problems with application to reservoir simulation](pubs/MGR-SPE-2017.pdf), Society of Petroleum Engineers (SPE), SPE Reservoir Simulation Conference, SPE-182723-MS (2017).
 
 1. C. Engwer, R.D. Falgout, and U.M. Yang, [Stencil computations for pde-based applications with examples from dune and hypre](pubs/engwer-falgout-yang-2017.pdf), Concurrency and Computation: Practice and Experience, 29 (2017). LLNL-JRNL-681537.
 

@@ -1,9 +1,9 @@
 
-1. Q.M. Bui, D. Osei-Kuffuor, N. Castelletto, and J.A. White, [A Scalable Multigrid Reduction Framework for Multiphase Poromechanics](https://arxiv.org/pdf/1904.05960.pdf), submitted.
+1. Q.M. Bui, D. Osei-Kuffuor, N. Castelletto, and J.A. White, [A Scalable Multigrid Reduction Framework for Multiphase Poromechanics](https://arxiv.org/pdf/1904.05960.pdf), SIAM J. Sci. Comput., to appear. LLNL-JRNL-772001.
 
-1. Q.M. Bui, L. Wang, and D. Osei-Kuffuor, [Algebraic Multigrid Preconditioners for Two-phase Flow in Porous Media with Phase Transitions](https://arxiv.org/pdf/1801.08464.pdf), Advances in Water Resources, 114 (2018), pp.19-28.
+1. Q.M. Bui, L. Wang, and D. Osei-Kuffuor, [Algebraic Multigrid Preconditioners for Two-phase Flow in Porous Media with Phase Transitions](https://arxiv.org/pdf/1801.08464.pdf), Advances in Water Resources, 114 (2018), pp.19-28. LLNL-JRNL-734458.
 
-1. J.A. White, N. Castelletto, S. Klevtsov, Q.M. Bui, D. Osei-Kuffuor, and H.A. Tchelepi, [A Two-Stage Preconditioner for Multiphase Poromechanics in Reservoir Simulation](https://arxiv.org/pdf/1812.05540.pdf), Computer Methods in Applied Mechanics and Engineering, 357 (2018).
+1. J.A. White, N. Castelletto, S. Klevtsov, Q.M. Bui, D. Osei-Kuffuor, and H.A. Tchelepi, [A Two-Stage Preconditioner for Multiphase Poromechanics in Reservoir Simulation](https://arxiv.org/pdf/1812.05540.pdf), Computer Methods in Applied Mechanics and Engineering, 357 (2018). LLNL-JRNL-763612.
 
 1. J.J. Brannick, F. Cao, K. Kahl, R.D. Falgout, and X. Hu, [Optimal interpolation and compatible relaxation in classical algebraic multigrid](pubs/opt-interp-2018-techreport.pdf), SIAM J. Sci. Comput., 40 (2018), pp.A1473-A1493. LLNL-JRNL-677036.
 

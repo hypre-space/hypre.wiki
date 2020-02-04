@@ -45,16 +45,13 @@ It may be useful to merge the master branch into the feature branch at this poin
 
 Create a pull request to finalize changes before merging into the master branch.
 
-Merge the feature into the master branch.
+Before merging, it may be wise to first update the feature branch (as outlined above) if it is behind the master, then run additional tests (even if the code itself has no conflicts, behavior changes are possible).
 
-    git checkout master    # Change to the master branch
-    git pull               # Pull in any new changes made to the master branch
-    git merge --no-ff foo  # Merge foo-dev into the master branch
+Merge the feature into the master branch by clicking on the *Merge pull request* button near the bottom of the pull request.  Keep the default setting ("Create a merge commit"), which will use the `--no-ff` option for the merge.
 
-Delete the feature branch both locally and remotely.
+Delete the feature branch after the merge.  The easiest way to do this is by clicking a button from within the pull request.  Alternatively, the branch can be deleted from the branch listing page.  GitHub will automatically provide a *Restore branch* button in the closed pull request.  It is a good idea to delete your local branch as well.
 
     git branch -d foo
-    git push origin --delete foo
 
 ## Useful Git Commands and Information
 

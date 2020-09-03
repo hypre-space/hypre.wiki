@@ -1,8 +1,8 @@
 _Some of this document is motivated by the [GitFlow](http://nvie.com/posts/a-successful-git-branching-model/) model._
 
-## Adding Non-trivial Features
+## Adding New Features
 
-Non-trivial features will be developed on a separate branch. Once the feature is finished, tested, and approved, it will be merged back into the master branch and the development branch will be deleted. Here is an example workflow for feature "foo":
+Most features and code changes should be developed on a separate branch. Once the feature is finished, tested, and approved, it will be merged back into the master branch and the development branch will be deleted. Here is an example workflow for feature "foo":
 
 ### Create New Development Branch 
 
@@ -45,9 +45,15 @@ It may be useful to merge the master branch into the feature branch at this poin
 
 Create a pull request to finalize changes before merging into the master branch.
 
-Before merging, it may be wise to first update the feature branch (as outlined above) if it is behind the master, then run additional tests (even if the code itself has no conflicts, behavior changes are possible).
+Before merging, it is wise to first update the feature branch (as outlined above) if it is behind the master, then run additional tests (even if the code itself has no conflicts, behavior changes are possible).
 
-Merge the feature into the master branch by clicking on the *Merge pull request* button near the bottom of the pull request.  Keep the default setting ("Create a merge commit"), which will use the `--no-ff` option for the merge.
+Once the pull request is approved, merge the feature into the master branch by selecting *Squash and merge* from the drop-down list on the *Merge pull request* button near the bottom of the page.  This will create a single new commit on the master branch for the merge.  Please take the time to rewrite the default commit message produced by GitHub (for pointers on writing effective commit messages, see below).  The general form of the message should be something like :
+
+> Title for this commit (#pull-request-number-goes-here)
+> 
+> This is an informative stand-alone description of the commit that replaces the itemized commit messages that GitHub inserts by default.
+
+Select *Confirm squash and merge* when ready to complete the merge.
 
 Delete the feature branch after the merge.  The easiest way to do this is by clicking a button from within the pull request.  Alternatively, the branch can be deleted from the branch listing page.  GitHub will automatically provide a *Restore branch* button in the closed pull request.  It is a good idea to delete your local branch as well.
 

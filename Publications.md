@@ -1,4 +1,6 @@
 
+1. R. Li, B. Sjogreen, and U.M. Yang, [A New Class of AMG Interpolation Methods Based on Matrix-Matrix Multiplications](pubs/li-sjogreen-yang-2020-mat-interp.pdf), submitted. LLNL-JRNL-812088.
+
 1. Q.M. Bui, D. Osei-Kuffuor, N. Castelletto, and J.A. White, [A Scalable Multigrid Reduction Framework for Multiphase Poromechanics](https://arxiv.org/pdf/1904.05960.pdf), SIAM J. Sci. Comput., to appear. LLNL-JRNL-772001.
 
 1. Q.M. Bui, L. Wang, and D. Osei-Kuffuor, [Algebraic Multigrid Preconditioners for Two-phase Flow in Porous Media with Phase Transitions](https://arxiv.org/pdf/1801.08464.pdf), Advances in Water Resources, 114 (2018), pp.19-28. LLNL-JRNL-734458.

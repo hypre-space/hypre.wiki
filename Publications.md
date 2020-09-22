@@ -1,6 +1,8 @@
 
 1. R. Li, B. Sjogreen, and U.M. Yang, [A New Class of AMG Interpolation Methods Based on Matrix-Matrix Multiplications](pubs/li-sjogreen-yang-2020-mat-interp.pdf), submitted. LLNL-JRNL-812088.
 
+1. W.B. Mitchell, R. Strzodka, and R.D. Falgout, [Parallel performance of algebraic multigrid domain decomposition (AMG-DD)](pubs/AMGDD-2020.pdf), Numer. Linear Algebra Appl., to appear. LLNL-JRNL-801850.
+
 1. Q.M. Bui, D. Osei-Kuffuor, N. Castelletto, and J.A. White, [A Scalable Multigrid Reduction Framework for Multiphase Poromechanics](https://arxiv.org/pdf/1904.05960.pdf), SIAM J. Sci. Comput., to appear. LLNL-JRNL-772001.
 
 1. Q.M. Bui, L. Wang, and D. Osei-Kuffuor, [Algebraic Multigrid Preconditioners for Two-phase Flow in Porous Media with Phase Transitions](https://arxiv.org/pdf/1801.08464.pdf), Advances in Water Resources, 114 (2018), pp.19-28. LLNL-JRNL-734458.
@@ -25,7 +27,7 @@
 
 1. R.D. Falgout and J.B. Schroder, [Non-Galerkin Coarse Grids for Algebraic Multigrid](pubs/nongalerkin-2013.pdf),SIAM J. Sci. Comput., 36 (2014), pp.C309-C334. LLNL-JRNL-641635.
 
-1. P. Vassilevski and U. M. Yang, [Reducing Communication in Algebraic Multigrid Using Additive Variants](pubs/additive_paper-2013.pdf),Numer. Linear Algebra Appl., 21 (2014), pp.275-296. LLNL-JRNL-637872.
+1. P. Vassilevski and U. M. Yang, [Reducing Communication in Algebraic Multigrid Using Additive Variants](pubs/additive_paper-2013.pdf), Numer. Linear Algebra Appl., 21 (2014), pp.275-296. LLNL-JRNL-637872.
 
 1. H. Gahvari, W. Gropp, K. E. Jordan, M. Schulz, and U. M. Yang, [Systematic Reduction of Data Movement in Algebraic Multigrid Solvers](pubs/AMGDataMovement-2013.pdf), Proceedings of the 2013 IEEE 27th International Symposium on Parallel and Distributed Processing Workshops and PhD Forum (IPDPSW 2013). LLNL-CONF-587832.
 

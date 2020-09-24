@@ -71,8 +71,7 @@ See the commit log in a graphical format showing the branch history.
 
 Other useful ways to visualize branch history, commit diffs, ...
 
-* Gitk - Use locally on the command line (i.e., `gitk` or `gitk --all`). Consider setting up (and saving) a custom view 
-  with `View -> New view` that shows "All refs" at a minimum.
+* Gitk - Use locally on the command line (i.e., `gitk` or `gitk --all`). Consider setting up (and saving) a custom view with `View -> New view` that shows "All refs" at a minimum.
 * GitHub - This is for code that is already pushed.
 
 ## Writing Effective Git Commit Logs

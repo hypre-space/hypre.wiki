@@ -55,9 +55,9 @@ Once the pull request is approved, merge the feature into the master branch by s
 
 Select *Confirm squash and merge* when ready to complete the merge.
 
-Delete the feature branch after the merge.  The easiest way to do this is by clicking a button from within the pull request.  Alternatively, the branch can be deleted from the branch listing page.  GitHub will automatically provide a *Restore branch* button in the closed pull request.  It is a good idea to delete your local branch as well.
+Delete the feature branch after the merge.  The easiest way to do this is by clicking a button from within the pull request.  Alternatively, the branch can be deleted from the branch listing page.  GitHub will automatically provide a *Restore branch* button in the closed pull request.  It is a good idea to delete your local branch as well, but you will need to use the `-D` option to avoid error messages related to the squash merge (see [this link](https://stackoverflow.com/questions/41946475/git-why-cant-i-delete-my-branch-after-a-squash-merge) for an explanation).
 
-    git branch -d foo
+    git branch -D foo
 
 ## Useful Git Commands and Information
 

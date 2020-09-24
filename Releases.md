@@ -22,9 +22,11 @@ Creating a release roughly involves the following: informing the other developer
 - [ ] Check that the regression tests all run cleanly
   - [ ] machine-tux
   - [ ] machine-tux-exlibs
+  - [ ] machine-tux-spack
   - [ ] machine-rztopaz
   - [ ] machine-syrah
   - [ ] machine-ray
+  - [ ] machine-lassen
   - [ ] machine-vs-pro
 - [ ] Tag repository with release number: `git tag -a v2.11.0 -m "Release v2.11.0"` and push the tags to the central repository: `git push --tags`
 - [ ] On the CASC cluster, copy the GitHub release tar file to `/usr/casc/hypre`.

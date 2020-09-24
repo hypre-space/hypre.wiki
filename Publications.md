@@ -1,3 +1,4 @@
+1. R. Li and C. Zhang, [Efficient Parallel Implementations of Sparse Triangular Solves for GPU Architectures](pubs/RLCZ2020.pdf), Proceedings of the 2020 SIAM Conference on Parallel Processing for Scientific Computing. 2020, 106-117
 
 1. R. Li, B. Sjogreen, and U.M. Yang, [A New Class of AMG Interpolation Methods Based on Matrix-Matrix Multiplications](pubs/li-sjogreen-yang-2020-mat-interp.pdf), submitted. LLNL-JRNL-812088.
 

@@ -1,6 +1,6 @@
 1. R. Li, B. Sjogreen, and U.M. Yang, [A New Class of AMG Interpolation Methods Based on Matrix-Matrix Multiplications](pubs/li-sjogreen-yang-2020-mat-interp.pdf), submitted. LLNL-JRNL-812088.
 
-1. R. Li and C. Zhang, [Efficient Parallel Implementations of Sparse Triangular Solves for GPU Architectures](pubs/RLCZ.pdf), Proceedings of the 2020 SIAM Conference on Parallel Processing for Scientific Computing. 2020, 106-117
+1. R. Li and C. Zhang, [Efficient Parallel Implementations of Sparse Triangular Solves for GPU Architectures](pubs/RLCZ.pdf), Proceedings of the 2020 SIAM Conference on Parallel Processing for Scientific Computing. 2020, 106-117. LLNL-PROC-799059.
 
 1. W.B. Mitchell, R. Strzodka, and R.D. Falgout, [Parallel performance of algebraic multigrid domain decomposition (AMG-DD)](pubs/AMGDD-2020.pdf), Numer. Linear Algebra Appl., to appear. LLNL-JRNL-801850.
 

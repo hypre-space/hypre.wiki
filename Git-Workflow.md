@@ -67,7 +67,7 @@ There are a couple of ways to handle these pull requests (PRs).  If the PR is st
 * Create development branch *PR-dev-branch* based on master
 * Change merge branch for *PR-orig*: Click *Edit*, select *PR-dev-branch* from drop-down menu, and *Save*
 * Merge *PR-orig* (to allow the possibility of multiple merges, do not use a squash merge in this case)
-* Create pull request *PR-dev* for *PR-dev-branch* and refer back to *PR-orig* (explicitly reference its number)
+* Create pull request *PR-dev* from *PR-dev-branch* and refer back to *PR-orig* (explicitly reference its number)
 * Close *PR-orig* at any time, or keep it around until the final merge of *PR-dev*
 
 ## Useful Git Commands and Information

@@ -59,6 +59,10 @@ Delete the feature branch after the merge.  The easiest way to do this is by cli
 
     git branch -D foo
 
+### Pull requests from outside the main development team
+
+There are a couple of ways to handle pull requests from users outside the main development team.  If the pull request is small and simple, then it can be reviewed and merged directly into master as described above.  For more complex pull requests that require developer involvement, a development branch should be created ... TODO
+
 ## Useful Git Commands and Information
 
 See a list of local and remote branches and which is the current branch.

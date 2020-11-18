@@ -59,9 +59,16 @@ Delete the feature branch after the merge.  The easiest way to do this is by cli
 
     git branch -D foo
 
-### Pull requests from outside the main development team
+## Pull requests from users outside the main development team
 
-There are a couple of ways to handle pull requests from users outside the main development team.  If the pull request is small and simple, then it can be reviewed and merged directly into master as described above.  For more complex pull requests that require developer involvement, a development branch should be created ... TODO
+There are a couple of ways to handle these pull requests (PRs).  If the PR is straightforward, it can be reviewed and merged directly into master as described above.  For a more significant PR, a development branch should be created for further development and testing:
+
+* User creates pull request *PR-orig* (usually this is set to merge to master)
+* Create development branch *PR-dev-branch* based on master
+* Change merge branch for *PR-orig*: Click *Edit*, select *PR-dev-branch* from drop-down menu, and *Save*
+* Merge *PR-orig* (to allow the possibility of multiple merges, do not use a squash merge in this case)
+* Create pull request *PR-dev* for *PR-dev-branch* and refer back to *PR-orig* (explicitly reference its number)
+* Close *PR-orig* at any time, or keep it around until the final merge of *PR-dev*
 
 ## Useful Git Commands and Information
 

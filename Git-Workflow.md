@@ -55,9 +55,20 @@ Once the pull request is approved, merge the feature into the master branch by s
 
 Select *Confirm squash and merge* when ready to complete the merge.
 
-Delete the feature branch after the merge.  The easiest way to do this is by clicking a button from within the pull request.  Alternatively, the branch can be deleted from the branch listing page.  GitHub will automatically provide a *Restore branch* button in the closed pull request.  It is a good idea to delete your local branch as well.
+Delete the feature branch after the merge.  The easiest way to do this is by clicking a button from within the pull request.  Alternatively, the branch can be deleted from the branch listing page.  GitHub will automatically provide a *Restore branch* button in the closed pull request.  It is a good idea to delete your local branch as well, but you will need to use the `-D` option to avoid error messages related to the squash merge (see [this link](https://stackoverflow.com/questions/41946475/git-why-cant-i-delete-my-branch-after-a-squash-merge) for an explanation).
 
-    git branch -d foo
+    git branch -D foo
+
+## Pull requests from users outside the main development team
+
+There are a couple of ways to handle these pull requests (PRs).  If the PR is straightforward, it can be reviewed and merged directly into master as described above.  For a more significant PR, a development branch should be created for further development and testing:
+
+* User creates pull request *PR-orig* (usually this is set to merge to master)
+* Create development branch *PR-dev-branch* based on master
+* Change merge branch for *PR-orig*: Click *Edit*, select *PR-dev-branch* from drop-down menu, and *Save*
+* Merge *PR-orig* (to allow the possibility of multiple merges, do not use a squash merge in this case)
+* Create pull request *PR-dev* from *PR-dev-branch* and refer back to *PR-orig* (explicitly reference its number)
+* Close *PR-orig* at any time, or keep it around until the final merge of *PR-dev*
 
 ## Useful Git Commands and Information
 
@@ -71,8 +82,7 @@ See the commit log in a graphical format showing the branch history.
 
 Other useful ways to visualize branch history, commit diffs, ...
 
-* Gitk - Use locally on the command line (i.e., `gitk` or `gitk --all`). Consider setting up (and saving) a custom view 
-  with `View -> New view` that shows "All refs" at a minimum.
+* Gitk - Use locally on the command line (i.e., `gitk` or `gitk --all`). Consider setting up (and saving) a custom view with `View -> New view` that shows "All refs" at a minimum.
 * GitHub - This is for code that is already pushed.
 
 ## Writing Effective Git Commit Logs

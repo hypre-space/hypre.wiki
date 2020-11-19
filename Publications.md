@@ -1,33 +1,37 @@
 
+1. R.D. Falgout, R. Li, B. Sjogreen, U.M. Yang, and L. Wang, [Porting hypre to Heterogeneous Computer Architectures: Strategies and Experiences](pubs/porting-hypre-2020.pdf), submitted. LLNL-JRNL-816235.
+
 1. R. Li, B. Sjogreen, and U.M. Yang, [A New Class of AMG Interpolation Methods Based on Matrix-Matrix Multiplications](pubs/li-sjogreen-yang-2020-mat-interp.pdf), submitted. LLNL-JRNL-812088.
 
 1. W.B. Mitchell, R. Strzodka, and R.D. Falgout, [Parallel performance of algebraic multigrid domain decomposition (AMG-DD)](pubs/AMGDD-2020.pdf), Numer. Linear Algebra Appl., to appear. LLNL-JRNL-801850.
 
-1. Q.M. Bui, D. Osei-Kuffuor, N. Castelletto, and J.A. White, [A Scalable Multigrid Reduction Framework for Multiphase Poromechanics](https://arxiv.org/pdf/1904.05960.pdf), SIAM J. Sci. Comput., to appear. LLNL-JRNL-772001.
+1. J. Hanophy, B.S. Southworth, R. Li, T. Manteuffel, and J. Morel, [Parallel Approximate Ideal Restriction Multigrid for Solving the SN Transport Equations](https://www.tandfonline.com/doi/full/10.1080/00295639.2020.1747263), Nuclear Science and Engineering, 194 (2020), pp. 989-1008. LLNL-JRNL-807107
 
-1. Q.M. Bui, L. Wang, and D. Osei-Kuffuor, [Algebraic Multigrid Preconditioners for Two-phase Flow in Porous Media with Phase Transitions](https://arxiv.org/pdf/1801.08464.pdf), Advances in Water Resources, 114 (2018), pp.19-28. LLNL-JRNL-734458.
+1. Q.M. Bui, D. Osei-Kuffuor, N. Castelletto, and J.A. White, [A Scalable Multigrid Reduction Framework for Multiphase Poromechanics of Heterogeneous Media](https://arxiv.org/pdf/1904.05960.pdf), SIAM J. Sci. Comput., 42 (2020), pp. B379-B396. LLNL-JRNL-772001.
+
+1. Q.M. Bui, L. Wang, and D. Osei-Kuffuor, [Algebraic Multigrid Preconditioners for Two-phase Flow in Porous Media with Phase Transitions](https://arxiv.org/pdf/1801.08464.pdf), Advances in Water Resources, 114 (2018), pp. 19-28. LLNL-JRNL-734458.
 
 1. J.A. White, N. Castelletto, S. Klevtsov, Q.M. Bui, D. Osei-Kuffuor, and H.A. Tchelepi, [A Two-Stage Preconditioner for Multiphase Poromechanics in Reservoir Simulation](https://arxiv.org/pdf/1812.05540.pdf), Computer Methods in Applied Mechanics and Engineering, 357 (2018). LLNL-JRNL-763612.
 
-1. J.J. Brannick, F. Cao, K. Kahl, R.D. Falgout, and X. Hu, [Optimal interpolation and compatible relaxation in classical algebraic multigrid](pubs/opt-interp-2018-techreport.pdf), SIAM J. Sci. Comput., 40 (2018), pp.A1473-A1493. LLNL-JRNL-677036.
+1. J.J. Brannick, F. Cao, K. Kahl, R.D. Falgout, and X. Hu, [Optimal interpolation and compatible relaxation in classical algebraic multigrid](pubs/opt-interp-2018-techreport.pdf), SIAM J. Sci. Comput., 40 (2018), pp. A1473-A1493. LLNL-JRNL-677036.
 
 1. L. Wang, D. Osei-Kuffuor, R.D. Falgout, I.D. Mishev, and J. Li, [Multigrid reduction for coupled flow problems with application to reservoir simulation](pubs/MGR-SPE-2017.pdf), Society of Petroleum Engineers (SPE), SPE Reservoir Simulation Conference, SPE-182723-MS (2017). LLNL-PROC-708970.
 
 1. C. Engwer, R.D. Falgout, and U.M. Yang, [Stencil computations for pde-based applications with examples from dune and hypre](pubs/engwer-falgout-yang-2017.pdf), Concurrency and Computation: Practice and Experience, 29 (2017). LLNL-JRNL-681537.
 
-1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, J.B. Schroder, and S. Vandewalle, [Multigrid Methods with Space-Time Concurrency](pubs/pit-mg-space-time-2017.pdf), Computing and Visualization in Science, 18 (2017), pp.123-143. LLNL-JRNL-678572.
+1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, J.B. Schroder, and S. Vandewalle, [Multigrid Methods with Space-Time Concurrency](pubs/pit-mg-space-time-2017.pdf), Computing and Visualization in Science, 18 (2017), pp. 123-143. LLNL-JRNL-678572.
 
-1. A. Bienz, R.D. Falgout, W. Gropp, L.N. Olson, and J.B. Schroder, [Reducing Parallel Communication in Algebraic Multigrid Through Sparsification](pubs/sparsification-2016.pdf), SIAM J. Sci. Comput., 38 (2016), pp.S332-S357. LLNL-JRNL-673388. [Supplimentary material](pubs/sparsification-2016-supplement.pdf).
+1. A. Bienz, R.D. Falgout, W. Gropp, L.N. Olson, and J.B. Schroder, [Reducing Parallel Communication in Algebraic Multigrid Through Sparsification](pubs/sparsification-2016.pdf), SIAM J. Sci. Comput., 38 (2016), pp. S332-S357. LLNL-JRNL-673388. [Supplimentary material](pubs/sparsification-2016-supplement.pdf).
 
-1. R. Bank, R. D. Falgout, T. Jones, T. A. Manteuffel, S. F. McCormick, and J. W. Ruge, [Algebraic Multigrid Domain and Range Decomposition (AMG-DD/AMG-RD)](pubs/AMGDD-2015.pdf), SIAM J. Sci. Comput., 37 (2015), pp.S113-S136. LLNL-JRNL-666751.
+1. R. Bank, R.D. Falgout, T. Jones, T. A. Manteuffel, S. F. McCormick, and J. W. Ruge, [Algebraic Multigrid Domain and Range Decomposition (AMG-DD/AMG-RD)](pubs/AMGDD-2015.pdf), SIAM J. Sci. Comput., 37 (2015), pp. S113-S136. LLNL-JRNL-666751.
 
 1. C. Ketelsen, T. Manteuffel, and J.B. Schroder, [Least-Squares Finite-Element Discretization of the Neutron Transport Equation in Spherical Geometry](pubs/transport-2014-KeMaSc.pdf), SIAM J. Sci. Comput., (to appear). LLNL-JRNL-656198.
 
-1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, and J.B. Schroder, [Parallel Time Integration with Multigrid](pubs/mgritPaper-2014.pdf), SIAM J. Sci. Comput., 36 (2014), pp.C635-C661. LLNL-JRNL-645325.
+1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, and J.B. Schroder, [Parallel Time Integration with Multigrid](pubs/mgritPaper-2014.pdf), SIAM J. Sci. Comput., 36 (2014), pp. C635-C661. LLNL-JRNL-645325.
 
-1. R.D. Falgout and J.B. Schroder, [Non-Galerkin Coarse Grids for Algebraic Multigrid](pubs/nongalerkin-2013.pdf),SIAM J. Sci. Comput., 36 (2014), pp.C309-C334. LLNL-JRNL-641635.
+1. R.D. Falgout and J.B. Schroder, [Non-Galerkin Coarse Grids for Algebraic Multigrid](pubs/nongalerkin-2013.pdf),SIAM J. Sci. Comput., 36 (2014), pp. C309-C334. LLNL-JRNL-641635.
 
-1. P. Vassilevski and U. M. Yang, [Reducing Communication in Algebraic Multigrid Using Additive Variants](pubs/additive_paper-2013.pdf), Numer. Linear Algebra Appl., 21 (2014), pp.275-296. LLNL-JRNL-637872.
+1. P. Vassilevski and U. M. Yang, [Reducing Communication in Algebraic Multigrid Using Additive Variants](pubs/additive_paper-2013.pdf), Numer. Linear Algebra Appl., 21 (2014), pp. 275-296. LLNL-JRNL-637872.
 
 1. H. Gahvari, W. Gropp, K. E. Jordan, M. Schulz, and U. M. Yang, [Systematic Reduction of Data Movement in Algebraic Multigrid Solvers](pubs/AMGDataMovement-2013.pdf), Proceedings of the 2013 IEEE 27th International Symposium on Parallel and Distributed Processing Workshops and PhD Forum (IPDPSW 2013). LLNL-CONF-587832.
 
@@ -41,7 +45,7 @@
 
 1. A.H. Baker, R.D. Falgout, Tz.V. Kolev, and U.M. Yang, [Scaling hypre's Multigrid Solvers to 100,000 Cores](pubs/Baker-2010-scaling-hypre.pdf), in High Performance Scientific Computing: Algorithms and Applications, M. Berry et al., eds., Springer (2012). LLNL-JRNL-479591.
 
-1. Tz. Kolev and P.S. Vassilevski, [Regular Decompositions for H(div) Spaces](pubs/kolev-vassilevski-regular_Hdiv-2012.pdf), Comput. Methods Appl. Math., 12 (2012), pp.437-447. LLNL-JRNL-520451.
+1. Tz. Kolev and P.S. Vassilevski, [Regular Decompositions for H(div) Spaces](pubs/kolev-vassilevski-regular_Hdiv-2012.pdf), Comput. Methods Appl. Math., 12 (2012), pp. 437-447. LLNL-JRNL-520451.
 
 1. A.H. Baker, R.D. Falgout, Tz.V. Kolev, and U.M. Yang, [Multigrid Smoothers for Ultraparallel Computing](pubs/smoothers-2011.pdf), SIAM J. Sci. Comput., 33 (2011), pp. 2864-2887. LLNL-JRNL-473191. [Additional Theory and Discussion](pubs/smoothers-2011-tr.pdf), LLNL Technical Report LLNL-TR-489114.
 

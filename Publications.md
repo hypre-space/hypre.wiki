@@ -6,7 +6,7 @@
 
 1. J. Hanophy, B.S. Southworth, R. Li, T. Manteuffel, and J. Morel, [Parallel Approximate Ideal Restriction Multigrid for Solving the SN Transport Equations](https://www.tandfonline.com/doi/full/10.1080/00295639.2020.1747263), Nuclear Science and Engineering, 194 (2020), pp. 989-1008. LLNL-JRNL-807107
 
-1. R. Li and C. Zhang, [Efficient Parallel Implementations of Sparse Triangular Solves for GPU Architectures](pubs/RLCZ.pdf), Proceedings of the 2020 SIAM Conference on Parallel Processing for Scientific Computing. 2020, 106-117. LLNL-PROC-799059.
+1. R. Li and C. Zhang, [Efficient Parallel Implementations of Sparse Triangular Solves for GPU Architectures](pubs/RLCZ.pdf), Proceedings of the 2020 SIAM Conference on Parallel Processing for Scientific Computing, pp. 106-117. LLNL-PROC-799059.
 
 1. Q.M. Bui, D. Osei-Kuffuor, N. Castelletto, and J.A. White, [A Scalable Multigrid Reduction Framework for Multiphase Poromechanics of Heterogeneous Media](https://arxiv.org/pdf/1904.05960.pdf), SIAM J. Sci. Comput., 42 (2020), pp. B379-B396. LLNL-JRNL-772001.
 

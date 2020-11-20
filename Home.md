@@ -13,3 +13,5 @@ Welcome to the hypre wiki!
 * [Documentation](https://hypre.readthedocs.io/en/latest/)
 * [Publications](Publications)
 * Citing hypre - TO DO
+* [Running on GPUs](GPUs)
+

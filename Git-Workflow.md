@@ -66,9 +66,9 @@ There are a couple of ways to handle these pull requests (PRs).  If the PR is st
 * User creates pull request *PR-orig* (usually this is set to merge to master)
 * Create development branch *PR-dev-branch* based on master
 * Change merge branch for *PR-orig*: Click *Edit*, select *PR-dev-branch* from drop-down menu, and *Save*
-* Merge *PR-orig* (to allow the possibility of multiple merges, do not use a squash merge in this case)
+* Merge *PR-orig* (do not use a squash merge in this case to maintain original log)
 * Create pull request *PR-dev* from *PR-dev-branch* and refer back to *PR-orig* (explicitly reference its number)
-* Close *PR-orig* at any time, or keep it around until the final merge of *PR-dev*
+* Close *PR-orig*
 
 ## Useful Git Commands and Information
 
@@ -82,8 +82,8 @@ See the commit log in a graphical format showing the branch history.
 
 Other useful ways to visualize branch history, commit diffs, ...
 
-* Gitk - Use locally on the command line (i.e., `gitk` or `gitk --all`). Consider setting up (and saving) a custom view with `View -> New view` that shows "All refs" at a minimum.
-* GitHub - This is for code that is already pushed.
+* Gitk - Use locally on the command line (i.e., `gitk` or `gitk --all`).  Consider setting up (and saving) a custom view with `View -> New view` that shows "All refs" at a minimum.
+* GitHub - This is for code that is already pushed.  Add `?w=1` to the end of the URL of a code diff to ignore whitespace.
 
 ## Writing Effective Git Commit Logs
 

@@ -68,5 +68,7 @@ A sample code of setting up IJ matrix A and solve Ax=b using AMG-preconditioned 
 ### Build hypre with Umpire
 Add the following `configure` options. The default is to use Umpire pooling allocator for GPU device and unified memory.
 ```
---with-umpire --with-umpire-include=/.../umpire/include --with-umpire-lib-dirs=/.../umpire/lib --with-umpire-libs=umpire
+--with-umpire --with-umpire-include=/.../umpire/include 
+--with-umpire-lib-dirs=/.../umpire/lib 
+--with-umpire-libs=umpire
 ```

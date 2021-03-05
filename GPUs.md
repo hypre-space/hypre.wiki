@@ -50,7 +50,7 @@ A sample code of setting up IJ matrix A and solve Ax=b using AMG-preconditioned 
  HYPRE_ParCSRPCGCreate(comm, &solver);
  HYPRE_BoomerAMGCreate(&precon);
  HYPRE_BoomerAMGSetRelaxType(precon, rlx_type); /* 7, 18, 11, 12, (3, 4, 6) */
- HYPRE_BoomerAMGSetRelaxOrder(precon, false); /* must be false */
+ HYPRE_BoomerAMGSetRelaxOrder(precon, FALSE); /* must be false */
  HYPRE_BoomerAMGSetCoarsenType(precon, coarsen_type); /* 8 */
  HYPRE_BoomerAMGSetInterpType(precon, interp_type); /* 3, 15, 6, 14, 18 */
  HYPRE_BoomerAMGSetAggNumLevels(precon, agg_num_levels);
@@ -64,4 +64,9 @@ A sample code of setting up IJ matrix A and solve Ax=b using AMG-preconditioned 
  HYPRE_PCGSolve(solver, parcsr_A, b, x);
  ...
  HYPRE_Finalize(); /* must be the last HYPRE function call */
+```
+### Build hypre with Umpire
+Add the following `configure` options. The default is to use Umpire pooling allocator for GPU device and unified memory.
+```
+--with-umpire --with-umpire-include=/.../umpire/include --with-umpire-lib-dirs=/.../umpire/lib --with-umpire-libs=umpire
 ```

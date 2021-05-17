@@ -10,7 +10,7 @@ Releases in hypre are assigned a number of the form MAJOR.MINOR.PATCH, where an 
 This approach is based loosely on [Semantic Versioning](http://semver.org/), but ultimately the decision about any particular release name is subjective and made on an individual basis by the hypre team. Some additional discussion on versioning can also be found in roundup [issue1347].
 
 ### Creating New Releases
-Creating a release roughly involves the following: informing the other developers; bumping the release number in a few places; testing and finalizing the code; and tagging. First, create a GitHub issue titled "New hypre release {number}" to advise @Developers of the target release date and ask that master branch updates be avoided until it is complete. Also add the "releases" label to the issue. The following checklist (shown in raw markdown format) contains a detailed list of the remaining steps involved. Copy-and-paste it into the new GitHub release issue to be updated along the way.
+Creating a release roughly involves the following: informing the other developers; bumping the release number; testing and finalizing the code; and tagging. First, create a GitHub issue titled "New hypre release {number}" to advise @Developers of the target release date and ask that master branch updates be avoided until it is complete. Also add the "releases" label to the issue. The following checklist (shown in raw markdown format) contains a detailed list of the remaining steps involved. Copy-and-paste it into the new GitHub release issue to be updated along the way.
 
 ```
 - [ ] [MAJOR] Initial documentation review meeting.
@@ -18,14 +18,12 @@ Creating a release roughly involves the following: informing the other developer
 - [ ] [MAJOR] Final documentation review meeting.
 - [ ] Update `CHANGELOG` file with information regarding contents of this release.
 - [ ] Verify that all agreed-upon changes have been committed.
-- [ ] Update `config/configure.in` and `CMakeLists.txt` with release number and date, then run `config/bootstrap` and commit changes to the repository.
+- [ ] Update `config/version.in` with release number and date, then run `config/update.sh` and commit changes to the repository.
 - [ ] Check that the regression tests all run cleanly
   - [ ] machine-tux
-  - [ ] machine-tux-exlibs
   - [ ] machine-tux-spack
   - [ ] machine-rztopaz
   - [ ] machine-syrah
-  - [ ] machine-ray
   - [ ] machine-lassen
   - [ ] machine-vs-pro
 - [ ] Tag repository with release number: `git tag -a v2.11.0 -m "Release v2.11.0"` and push the tags to the central repository: `git push --tags`

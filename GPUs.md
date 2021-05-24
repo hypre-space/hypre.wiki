@@ -32,9 +32,9 @@ A sample code of setting up IJ matrix A and solve Ax=b using AMG-preconditioned 
  HYPRE_SetExecutionPolicy(HYPRE_EXEC_DEVICE);
  /* use hypre's SpGEMM instead of cuSPARSE */
  HYPRE_CSRMatrixSetSpGemmUseCusparse(FALSE);
- /* hypre's GPU memory pool */
+ /* use hypre's GPU memory pool */
  HYPRE_SetGPUMemoryPoolSize(bin_growth, min_bin, max_bin, max_bytes);
- /* Umpire GPU memory pool */
+ /* or use Umpire GPU memory pool */
  HYPRE_SetUmpireUMPoolName("HYPRE_UM_POOL_TEST");
  HYPRE_SetUmpireDevicePoolName("HYPRE_DEVICE_POOL_TEST");
  ...

@@ -31,12 +31,18 @@ A sample code of setting up IJ matrix A and solve Ax=b using AMG-preconditioned 
  /* setup AMG on GPUs */
  HYPRE_SetExecutionPolicy(HYPRE_EXEC_DEVICE);
  /* use hypre's SpGEMM instead of cuSPARSE */
- HYPRE_CSRMatrixSetSpGemmUseCusparse(FALSE);
- /* use hypre's GPU memory pool */
- HYPRE_SetGPUMemoryPoolSize(bin_growth, min_bin, max_bin, max_bytes);
- /* or use Umpire GPU memory pool */
- HYPRE_SetUmpireUMPoolName("HYPRE_UM_POOL_TEST");
- HYPRE_SetUmpireDevicePoolName("HYPRE_DEVICE_POOL_TEST");
+ HYPRE_SetSpGemmUseCusparse(FALSE);
+ if (useHypreGpuMemPool)
+ {
+    /* use hypre's GPU memory pool */
+    HYPRE_SetGPUMemoryPoolSize(bin_growth, min_bin, max_bin, max_bytes);
+ }
+ else if (useUmpireGpuMemPool)
+ {
+    /* or use Umpire GPU memory pool */
+    HYPRE_SetUmpireUMPoolName("HYPRE_UM_POOL_TEST");
+    HYPRE_SetUmpireDevicePoolName("HYPRE_DEVICE_POOL_TEST");
+ }
  ...
  /* setup IJ matrix A */
  HYPRE_IJMatrixCreate(comm, first_row, last_row, first_col, last_col, &ij_A);

@@ -24,6 +24,8 @@ Current AMG setup and solve parameters that have GPU support are listed as follo
 A sample code of setting up IJ matrix A and solve Ax=b using AMG-preconditioned CG is shown below.
 
 ```c
+ cudaSetDevice(device_id); /* GPU binding */
+ ...
  HYPRE_Init(); /* must be the first HYPRE function call */
  ...
  /* AMG in GPU memory (default) */
@@ -64,7 +66,7 @@ A sample code of setting up IJ matrix A and solve Ax=b using AMG-preconditioned 
  HYPRE_BoomerAMGSetAggNumLevels(precon, agg_num_levels);
  HYPRE_BoomerAMGSetAggInterpType(precon, agg_interp_type); /* 5 or 7 */
  HYPRE_BoomerAMGSetKeepTranspose(precon, TRUE); /* keep transpose to avoid SpMTV */
- HYPRE_BoomerAMGSetRAP2(precon, 0); /* RAP in two multiplications (default: 0) */
+ HYPRE_BoomerAMGSetRAP2(precon, FALSE); /* RAP in two multiplications (default: FALSE) */
  HYPRE_ParCSRPCGSetPrecond(solver, HYPRE_BoomerAMGSolve, HYPRE_BoomerAMGSetup, precon);
  HYPRE_PCGSetup(solver, parcsr_A, b, x);
  ...

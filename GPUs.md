@@ -32,6 +32,8 @@ A sample code of setting up IJ matrix A and solve Ax=b using AMG-preconditioned 
  HYPRE_SetExecutionPolicy(HYPRE_EXEC_DEVICE);
  /* use hypre's SpGEMM instead of cuSPARSE */
  HYPRE_SetSpGemmUseCusparse(FALSE);
+ /* use GPU RNG */
+ HYPRE_SetUseGpuRand(TRUE);
  if (useHypreGpuMemPool)
  {
     /* use hypre's GPU memory pool */

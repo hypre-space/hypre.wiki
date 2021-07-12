@@ -156,4 +156,4 @@
 
 1. A.J. Cleary, R.D. Falgout, V.E. Henson, and J.E. Jones, [Coarse-Grid Selection for Parallel Algebraic Multigrid](pubs/Pamg.pdf), in Proc. of the Fifth International Symposium on Solving Irregularly Structured Problems in Parallel, vol. 1457 of Lecture Notes in Computer Science, New York, 1998, Springer-Verlag, pp. 104-115. Held at Lawrence Berkeley National Laboratory, Berkeley, CA, August 9-11, 1998. UCRL-JC-130893.
 
-1. S.F. Ashby and R.D. Falgout, [A Parallel Multigrid Preconditioned Conjugate Gradient Algorithm for Groundwater Flow Simulations](pubs/ashby_falgout_pfmg.pdf), Nuclear Science and Engineering, 124 (1996), pp. 145-159. UCRL-JC-122359.
+1. S.F. Ashby and R.D. Falgout, [A Parallel Multigrid Preconditioned Conjugate Gradient Algorithm for Groundwater Flow Simulations](pubs/ashby-falgout-pfmg-v2021.pdf), Nuclear Science and Engineering, 124 (1996), pp. 145-159. UCRL-JC-122359.

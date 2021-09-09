@@ -29,6 +29,7 @@ Creating a release roughly involves the following: informing the other developer
 - [ ] Tag repository with release number: `git tag -a v2.11.0 -m "Release v2.11.0"` and push the tags to the central repository: `git push --tags`
 - [ ] On the CASC cluster, copy the GitHub release tar file to `/usr/casc/hypre`.
 - [ ] On the RZ, copy the GitHub tar file to `/usr/gapps/hypre` (for backup reasons).
+- [ ] Update Spack Package and create Spack pull request.
 - [ ] Close the new release GitHub issue.
 ```
 

@@ -33,6 +33,15 @@ Creating a release roughly involves the following: informing the other developer
 - [ ] Close the new release GitHub issue.
 ```
 
+#### Updating the hypre Spack package
+The hypre Spack package is located [here](spack/var/spack/repos/builtin/packages/hypre/package.py). Once the release has been tagged, the Spack `checksum` command can be used to generate the new version information. This command fetches the available tarballs for a package and prints out a list of version commands ready to copy/paste into the package file:
+```
+spack checksum hypre
+```
+(Default = 1 for most recent release)
+
+The output is the version command that should be added to the list of available versions in the hypre Spack package, after the `develop` version. Also any changes to the configure options in the release should be added (like re-naming or deprecating configure options). Once these changes are complete, a PR should be opened to merge the changes into Spack's develop branch.
+
 ### Creating New Test Releases
 Test releases can sometimes be useful prior to official releases. Creating one basically involves tagging the repository with a special name that is generated via the git command `git describe --tags {SHA-1 reference}` where the "{SHA-1 reference}" is some specific git node (in short or long form) that can also be left blank (indicating the current node). The node can be on any branch in the repository. The name generated will look something like `v2.15.1-69-g562c29a` which refers to node `562c29a` (short name) and indicates that it is `69` commits after the previous annotated tag `v2.15.1` (standard releases are marked with annotated tags via the '-a' option above). This name can then be used to tag the node and create a test release as follows:
 

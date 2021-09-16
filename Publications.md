@@ -1,8 +1,8 @@
-1. R.D. Falgout, R. Li, B. Sjogreen, U.M. Yang, and L. Wang, [Porting hypre to Heterogeneous Computer Architectures: Strategies and Experiences](pubs/porting-hypre-2020.pdf), submitted. LLNL-JRNL-816235.
+1. R.D. Falgout, R. Li, B. Sjogreen, U.M. Yang, and L. Wang, [Porting hypre to Heterogeneous Computer Architectures: Strategies and Experiences](pubs/porting-hypre-2020.pdf), Parallel Computing, to appear. LLNL-JRNL-816235.
 
-1. R. Li, B. Sjogreen, and U.M. Yang, [A New Class of AMG Interpolation Methods Based on Matrix-Matrix Multiplications](pubs/li-sjogreen-yang-2020-mat-interp.pdf), submitted. LLNL-JRNL-812088.
+1. R. Li, B. Sjogreen, and U.M. Yang, [A New Class of AMG Interpolation Methods Based on Matrix-Matrix Multiplications](pubs/li-sjogreen-yang-2020-mat-interp.pdf), SIAM J. Sci. Comput., online (2021). LLNL-JRNL-812088.
 
-1. W.B. Mitchell, R. Strzodka, and R.D. Falgout, [Parallel performance of algebraic multigrid domain decomposition (AMG-DD)](pubs/AMGDD-2020.pdf), Numer. Linear Algebra Appl., to appear. LLNL-JRNL-801850.
+1. W.B. Mitchell, R. Strzodka, and R.D. Falgout, [Parallel performance of algebraic multigrid domain decomposition (AMG-DD)](pubs/AMGDD-2020.pdf), Numer. Linear Algebra Appl., 28 (2021). LLNL-JRNL-801850.
 
 1. J. Hanophy, B.S. Southworth, R. Li, T. Manteuffel, and J. Morel, [Parallel Approximate Ideal Restriction Multigrid for Solving the SN Transport Equations](https://www.tandfonline.com/doi/full/10.1080/00295639.2020.1747263), Nuclear Science and Engineering, 194 (2020), pp. 989-1008. LLNL-JRNL-807107
 

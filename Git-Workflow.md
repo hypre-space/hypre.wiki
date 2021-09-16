@@ -70,6 +70,10 @@ There are a couple of ways to handle these pull requests (PRs).  If the PR is st
 * Create pull request *PR-dev* from *PR-dev-branch* and refer back to *PR-orig* (explicitly reference its number)
 * Close *PR-orig*
 
+## Notes on branch-to-branch merges
+
+Sometimes it is useful to use a branch to update another branch, especially when major features are being developed.  In these cases, it is usually better *not* to use squash-merge, because git may lose track of its relationship to `master`.  That is, even if a branch is up to date with master, after a squash-merge into another branch, that may no longer be the case.  This is explained in more detail [here](https://github.com/git/git/blob/e0a2f5cbc585657e757385ad918f167f519cfb96/Documentation/gitfaq.txt#L247-L274).  In short, using a squash-merge from branch to branch is still okay in certain situations, but be careful when doing it, because additional conflict resolution may be necessary.
+
 ## Useful Git Commands and Information
 
 See a list of local and remote branches and which is the current branch.

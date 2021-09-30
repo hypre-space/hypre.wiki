@@ -18,7 +18,7 @@ Creating a release roughly involves the following: informing the other developer
 - [ ] [MAJOR] Final documentation review meeting.
 - [ ] Update `CHANGELOG` file with information regarding contents of this release.
 - [ ] Verify that all agreed-upon changes have been committed.
-- [ ] Update `config/version.in` with release number and date, then run `config/update.sh` and commit changes to the repository.
+- [ ] Update `config/version.sh` with release number and date, then run `config/update.sh` and commit changes to the repository.
 - [ ] Check that the regression tests all run cleanly
   - [ ] machine-tux
   - [ ] machine-tux-spack

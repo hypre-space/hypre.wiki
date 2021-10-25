@@ -1,4 +1,4 @@
-1. R.D. Falgout, R. Li, B. Sjogreen, U.M. Yang, and L. Wang, [Porting hypre to Heterogeneous Computer Architectures: Strategies and Experiences](pubs/porting-hypre-2020.pdf), Parallel Computing, to appear. LLNL-JRNL-816235.
+1. R.D. Falgout, R. Li, B. Sjogreen, U.M. Yang, and L. Wang, [Porting hypre to Heterogeneous Computer Architectures: Strategies and Experiences](pubs/porting-hypre-2021.pdf), Parallel Computing, 108 (2021). LLNL-JRNL-816235.
 
 1. R. Li, B. Sjogreen, and U.M. Yang, [A New Class of AMG Interpolation Methods Based on Matrix-Matrix Multiplications](pubs/li-sjogreen-yang-2020-mat-interp.pdf), SIAM J. Sci. Comput., online (2021). LLNL-JRNL-812088.
 

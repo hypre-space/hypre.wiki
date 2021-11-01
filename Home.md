@@ -6,7 +6,7 @@ Welcome to the hypre wiki!
 * [Git Workflow](Git-Workflow)
 * [Testing](Testing)
 * [Releases](Releases)
-* [Coding Guidelines](Coding) - draft
+* [Coding Style](Coding-Style) - draft
 
 ### For Users and Collaborators
 

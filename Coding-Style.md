@@ -52,6 +52,6 @@ Fortran 90/95 limits function names to 31 characters and this is the current pra
 ### Standards
 To ease portability and maintenance, standards are used as much as possible (some regression testing is also done to ensure this).  The following are currently assumed (**update this and make sure it is correct**):
 * CPU code: ISO C99
-* Fortran interface: F95 (?)
-* GPU code: ISO C++11 (?)
+* Fortran interface: F90
+* GPU code: ISO C++11
 

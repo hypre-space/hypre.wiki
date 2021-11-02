@@ -10,3 +10,27 @@ Developers are encouraged to install `astyle` and use it before committing new c
     config/astyle-apply.sh .
 
 Also consider installing the `pre-commit` git hook in [`src/config/githooks`](https://github.com/hypre-space/hypre/tree/style/src/config/githooks) to do this automatically on each `git commit`.
+
+### Naming Conventions
+1. Functions and macros with parameters should be named as follows:
+```
+HYPRE_MixedCase(...)          /* User interface routines */
+hypre_MixedCase(...)          /* Internal non-user routines */
+```
+2. Macros without parameters should be named as follows:
+```
+HYPRE_ALL_CAPS          /* User interface macros */
+hypre_ALL_CAPS          /* Internal non-user macros */
+```
+3. Types should be named as follows:
+```
+HYPRE_MixedCase          /* User interface types */
+hypre_MixedCase          /* Internal non-user types */
+```
+4. It is preferred that variables be named as follows so that it is easy to distinguish variables from functions and macros:
+```
+lower_case_with_underscores
+```
+
+### Fortran
+Fortran 90/95 limits function names to 31 characters and this is the current practice in hypre's Fortran interface.

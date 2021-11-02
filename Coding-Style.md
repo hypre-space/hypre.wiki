@@ -54,4 +54,5 @@ To ease portability and maintenance, standards are used as much as possible (som
 * CPU code: C99
 * Fortran interface: F90
 * GPU code: C++11
+* MPI standard: MPI-2 (most of the code is MPI-1)
 

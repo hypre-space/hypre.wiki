@@ -32,5 +32,13 @@ It is preferred that variables be named as follows so that it is easy to disting
 lower_case_with_underscores
 ```
 
+### Functions
+Function parameters should be ordered as: *input*, *input/output*, *output*.  One exception is that hypre object names should always appear first in the argument list.  For example, a routine for setting the coefficients of a matrix object should look like as follows, even though `matrix_object` is an *input/output* parameter:
+```
+HYPRE_SetMatrixCoeffs(matrix_object, ...)
+```
+Functions should have integer return values to indicate error codes.
+
 ### Fortran
-Fortran 90/95 limits function names to 31 characters and this is the current practice in hypre's Fortran interface.
+Fortran 90/95 limits function names to 31 characters and this is the current practice in hypre's Fortran interface.  The last argument in Fortran interface functions should be an integer error code.
+

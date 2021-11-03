@@ -50,7 +50,7 @@ Either of the following comment types may be used in hypre:
 Fortran 90/95 limits function names to 31 characters and this is the current practice in hypre's Fortran interface.  The last argument in Fortran interface functions should be an integer error code.
 
 ### Standards
-To ease portability and maintenance, standards are used as much as possible (some regression testing is also done to ensure this).  The following are currently assumed (**update this and make sure it is correct**):
+To ease portability and maintenance, standards are used as much as possible (some regression testing is also done to ensure this).  The following are currently assumed:
 * CPU code: C99
 * Fortran interface: F90
 * GPU code: C++11

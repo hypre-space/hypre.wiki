@@ -18,7 +18,7 @@ Current AMG setup and solve parameters that have GPU support are listed as follo
     * RAP: 2-multiplication R(AP), 1-multiplication RAP
  
 * AMG solve
-    * Smoothers: Jacobi (7), l1-Jacobi (18), two-stage Gauss-Seidel (11, 12). Relaxation order must be 0, i.e., lexicographic order
+    * Smoothers: Jacobi (7), two-stage Gauss-Seidel (11, 12), l1-Jacobi (18), and Chebyshev (16). Relaxation order can be lexicographic order, or C/F for (7) and (18).
     * Matrix-by-vector: save **local** transposes of P to explicitly multiply with P^{T}
 
 A sample code of setting up IJ matrix A and solve Ax=b using AMG-preconditioned CG is shown below.

@@ -34,11 +34,10 @@ Creating a release roughly involves the following: informing the other developer
 ```
 
 #### Updating the hypre Spack package
-The hypre Spack package is located [here](https://github.com/spack/spack/blob/develop/var/spack/repos/builtin/packages/hypre/package.py). Once the release has been tagged, the Spack `checksum` command can be used to generate the new version information. This command fetches the available tarballs for a package and prints out a list of version commands ready to copy/paste into the package file:
+The hypre Spack package is located [here](https://github.com/spack/spack/blob/develop/var/spack/repos/builtin/packages/hypre/package.py). Once the release has been tagged, the Spack `checksum` command can be used to generate the new version information. This command fetches the available tarballs that were requested for a package and prints out a list of version commands ready to copy/paste into the package file. For a new version x.y.z, run the command:
 ```
-spack checksum hypre
+spack checksum hypre x.y.z
 ```
-(Default = 1 for most recent release)
 
 The output is the version command that should be added to the list of available versions in the hypre Spack package, after the `develop` version. Also any changes to the configure options in the release should be added (like re-naming or deprecating configure options). Once these changes are complete, a PR should be opened to merge the changes into Spack's develop branch.
 

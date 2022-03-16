@@ -22,6 +22,8 @@
 
 1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, J.B. Schroder, and S. Vandewalle, [Multigrid Methods with Space-Time Concurrency](pubs/pit-mg-space-time-2017.pdf), Computing and Visualization in Science, 18 (2017), pp. 123-143. LLNL-JRNL-678572.
 
+1. A.H. Baker, A. Klawonn, Tz. Kolev, M. Lanser, O. Rheinbach, and U.M. Yang, [Scalability of Classical Algebraic Multigrid for Elasticity to half a Million Parallel Tasks](pubs/sppexa-AMG-2016.pdf), in Bungartz, Neumann, Nagel (eds): Software for Exascale Computing ‐ SPPEXA 2013‐2015, Springer (2016).
+
 1. A. Bienz, R.D. Falgout, W. Gropp, L.N. Olson, and J.B. Schroder, [Reducing Parallel Communication in Algebraic Multigrid Through Sparsification](pubs/sparsification-2016.pdf), SIAM J. Sci. Comput., 38 (2016), pp. S332-S357. LLNL-JRNL-673388. [Supplimentary material](pubs/sparsification-2016-supplement.pdf).
 
 1. R. Bank, R.D. Falgout, T. Jones, T. A. Manteuffel, S. F. McCormick, and J. W. Ruge, [Algebraic Multigrid Domain and Range Decomposition (AMG-DD/AMG-RD)](pubs/AMGDD-2015.pdf), SIAM J. Sci. Comput., 37 (2015), pp. S113-S136. LLNL-JRNL-666751.

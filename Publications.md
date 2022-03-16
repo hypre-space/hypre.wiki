@@ -28,6 +28,8 @@
 
 1. R. Bank, R.D. Falgout, T. Jones, T. A. Manteuffel, S. F. McCormick, and J. W. Ruge, [Algebraic Multigrid Domain and Range Decomposition (AMG-DD/AMG-RD)](pubs/AMGDD-2015.pdf), SIAM J. Sci. Comput., 37 (2015), pp. S113-S136. LLNL-JRNL-666751.
 
+1. J. Park, M. Smelyanskiy, U.M. Yang, D. Mudigere, and P. Dubey, [High-Performance Algebraic Multigrid Solver Optimized for Multi-Core Based Distributed Parallel Systems](pubs/park-etal-sc15-amg.pdf), Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis 2015 (SC15).
+
 1. C. Ketelsen, T. Manteuffel, and J.B. Schroder, [Least-Squares Finite-Element Discretization of the Neutron Transport Equation in Spherical Geometry](pubs/transport-2014-KeMaSc.pdf), SIAM J. Sci. Comput., (to appear). LLNL-JRNL-656198.
 
 1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, and J.B. Schroder, [Parallel Time Integration with Multigrid](pubs/mgritPaper-2014.pdf), SIAM J. Sci. Comput., 36 (2014), pp. C635-C661. LLNL-JRNL-645325.

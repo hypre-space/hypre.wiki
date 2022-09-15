@@ -63,12 +63,12 @@ Delete the feature branch after the merge.  The easiest way to do this is by cli
 
 There are a couple of ways to handle these pull requests (PRs).  If the PR is straightforward, it can be reviewed and merged directly into master as described above.  For a more significant PR, a development branch should be created for further development and testing:
 
-* User creates pull request *PR-orig* (usually this is set to merge to master)
-* Create development branch *PR-dev-branch* based on master
-* Change merge branch for *PR-orig*: Click *Edit*, select *PR-dev-branch* from drop-down menu, and *Save*
-* Merge *PR-orig* (do not use a squash merge in this case to maintain original log)
-* Create pull request *PR-dev* from *PR-dev-branch* and refer back to *PR-orig* (explicitly reference its number)
-* Close *PR-orig*
+* Collaborator creates pull request *PR-orig* (usually this is set to merge to master)
+* Hypre developer creates development branch *PR-dev-branch* based on master
+* Hypre developer changes merge branch for *PR-orig*: Click *Edit*, select *PR-dev-branch* from drop-down menu, and *Save*
+* Hypre developer merges *PR-orig* into *PR-dev-branch* (do not use a squash merge in this case to maintain original log)
+* Hypre developer creates pull request *PR-dev* from *PR-dev-branch* and refer back to *PR-orig* (explicitly reference its number)
+* Hypre developer closes *PR-orig*
 
 ## Notes on branch-to-branch merges
 

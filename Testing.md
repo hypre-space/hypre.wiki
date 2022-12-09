@@ -39,4 +39,5 @@ To check the results, look at the error files as before:
 Cleaning up the output can be done with the `src/test/cleantest.sh` script.
 
 ## Running on LC machines with GPU
-To pass the tests, use `-save` with `runtest.sh` such as `-save ray` and `-save lassen` on Ray and Lassen respectively. It is also recommended to add `-mpibind` to make the runs faster. For main test scripts as `machine-lassen.sh` and `machine-ray.sh`, it is important to make sure to run on exactly 4 nodes. Consider using the scripts [ray.sh](https://github.com/hypre-space/hypre/wiki/files/ray.sh) and [lassen.sh](https://github.com/hypre-space/hypre/wiki/files/lassen.sh) to submit the jobs.
+### lassen
+To pass the tests, run `runtest.sh` with `-save lassen` on lassen. It is also recommended to add `-mpibind` to make the runs faster. For main test script `machine-lassen.sh`, it is important to make sure to run on **exactly 4** nodes. Consider using the script [lassen.sh](https://github.com/hypre-space/hypre/wiki/files/lassen.sh) to submit the job.

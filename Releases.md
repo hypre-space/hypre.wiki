@@ -20,16 +20,16 @@ Creating a release roughly involves the following: informing the other developer
 - [ ] [MAJOR.MINOR] Update user and reference manuals.
 - [ ] [MAJOR] Final documentation review meeting.
 - [ ] Update `CHANGELOG` file with information regarding contents of this release.
-- [ ] Update `config/version.sh` with release number and date, then run `config/update.sh` and commit changes to the repository.
-- [ ] Check the regression tests.
+- [ ] Update `config/version.sh` with release number and date, then run `config/update.sh` and commit changes.
+- [ ] Check regression tests.
   - [ ] machine-tux
   - [ ] machine-tux-spack
   - [ ] machine-rztopaz
   - [ ] machine-syrah
   - [ ] machine-lassen
 - [ ] Squash merge the PR.
-- [ ] Tag the repository with the release number: `git tag -a v2.11.0 -m "Release v2.11.0"`
-- [ ] Push the tags to the central repository: `git push --tags`
+- [ ] Tag repository with release number: `git tag -a v2.11.0 -m "Release v2.11.0"`
+- [ ] Push tags to central repository: `git push --tags`
 - [ ] Create a GitHub Release.
 - [ ] On the CASC cluster, copy the GitHub release tar file to `/usr/casc/hypre`.
 - [ ] On the RZ, copy the GitHub tar file to `/usr/gapps/hypre` (for backup reasons).

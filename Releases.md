@@ -43,15 +43,8 @@ This has a number of advantages.  Here are the basic steps:
 * Click on "Draft a new release" (top right)
 * Select the latest version in `Choose a tag`
 * Insert a release title such as "Release v2.11.0"
-* Access CHANGELOG in another tab
-  * Click on the number for the most recent line starting with "Version ..."
-  * Press CTRL+SHIFT and click on the number of the last line containing changes of this release
-  * Click on the "three dots" (...) and then "Copy permalink" 
-* In the box "Describe this release", type:
-```
-       For a summary of the changes between this and the previous release, see [CHANGELOG](Insert_Link_Saved_Above_Here)
-       **Full Changelog**: https://github.com/hypre-space/hypre/compare/Insert_Versions_Here (example: Insert_Versions_Here=v2.25.0...v2.26.0)
-```
+* Click on "Generate release notes" (top right of the "Describe this release" box)
+* In the box "Describe this release", remove all text except the "Full Changelog" at the end.
 * Click on "Update Release"
 
 #### Updating the hypre Spack package

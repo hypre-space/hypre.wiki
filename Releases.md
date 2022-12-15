@@ -37,8 +37,8 @@ Creating a release roughly involves the following: informing the other developer
 - [ ] Close the new release GitHub issue.
 ```
 
-#### Creating a GitHub Release (draft)
-This has a number of advantages.  Here are the basic steps:
+#### Creating a GitHub Release
+Releases are deployable software iterations which can be packaged and published for users to download and use. They allow customized notifications to users after deployment and an easy way to compare changes between different hypre versions through GitHub's web interface. Here are the basic steps for generating a GitHub release of hypre:
 * Access https://github.com/hypre-space/hypre/releases
 * Click on "Draft a new release" (top right)
 * Select the latest version in `Choose a tag`

@@ -16,9 +16,8 @@ Creating a release roughly involves the following: informing the other developer
 - [ ] Create a PR with title "Release 2.11.0" on branch `release-2.11.0`.
   - [ ] Reference this issue in the description
   - [ ] Add reviewers
-- [ ] [MAJOR] Initial documentation review meeting.
+- [ ] [MAJOR] Documentation review(s).
 - [ ] [MAJOR.MINOR] Update user and reference manuals.
-- [ ] [MAJOR] Final documentation review meeting.
 - [ ] Update `CHANGELOG` file with information regarding contents of this release.
 - [ ] Update `config/version.sh` with release number and date, then run `config/update.sh` and commit changes.
 - [ ] Check regression tests.

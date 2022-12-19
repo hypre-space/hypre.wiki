@@ -14,12 +14,12 @@ Creating a release roughly involves the following: informing the other developer
 
 ```
 - [ ] Create a PR with title "Release 2.11.0" on branch `release-2.11.0`.
-  - [ ] Reference this issue in the description
-  - [ ] Add reviewers
+  - [ ] Create branch
+  - [ ] Update `CHANGELOG` file with information regarding contents of this release.
+  - [ ] Update `config/version.sh` with release number and date, then run `config/update.sh` and commit changes.
+  - [ ] Create PR, reference this issue in the description, and add reviewers
 - [ ] [MAJOR] Documentation review(s).
 - [ ] [MAJOR.MINOR] Update user and reference manuals.
-- [ ] Update `CHANGELOG` file with information regarding contents of this release.
-- [ ] Update `config/version.sh` with release number and date, then run `config/update.sh` and commit changes.
 - [ ] Check regression tests.
   - [ ] machine-tux
   - [ ] machine-tux-spack

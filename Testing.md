@@ -39,5 +39,5 @@ To check the results, look at the error files as before:
 Cleaning up the output can be done with the `src/test/cleantest.sh` script.
 
 ## Running on LC machines with GPU
-### lassen
-To pass the tests, run `runtest.sh` with `-save lassen` on lassen. It is also recommended to add `-mpibind` to make the runs faster. For the main test script `machine-lassen.sh`, it is important to make sure to run on **exactly 4** nodes. Consider using the script [lassen.sh](https://github.com/hypre-space/hypre/wiki/files/lassen.sh) to submit the job. The regression tests on tioga require **2 nodes**.
+### lassen and tioga
+To pass the tests, run `runtest.sh` with `-save lassen` on lassen. It is also recommended to add `-mpibind` to make the runs faster. For the main test script `machine-lassen.sh`, it is important to make sure to run on **exactly 4** nodes. Consider using the script [lassen.sh](https://github.com/hypre-space/hypre/wiki/files/lassen.sh) to submit the job. The regression tests on tioga require **2 nodes**. Run with submitting [tioga.sh](https://github.com/hypre-space/hypre/wiki/files/tioga.sh)

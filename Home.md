@@ -7,6 +7,7 @@ Welcome to the hypre wiki!
 * [Testing](Testing)
 * [Releases](Releases)
 * [Coding Style](Coding-Style)
+* [Requirements](Requirements)
 
 ### For Users and Collaborators
 

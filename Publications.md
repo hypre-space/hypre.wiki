@@ -1,4 +1,4 @@
-1. V.A.P. Magri, R.D. Falgout, and U.M. Yang, [A New Semi-Structured Algebraic Multigrid Method](pubs/ssamg-2022-05.pdf), submitted (2022). LLNL-JRNL-834288.
+1. V.A.P. Magri, R.D. Falgout, and U.M. Yang, [A New SemiStructured Algebraic Multigrid Method](pubs/ssamg-2023.pdf), SIAM J. Sci. Comput., 45 (2023), pp. S439-S460. LLNL-JRNL-834288.
 
 1. R.D. Falgout, R. Li, B. Sjogreen, U.M. Yang, and L. Wang, [Porting hypre to Heterogeneous Computer Architectures: Strategies and Experiences](pubs/porting-hypre-2021.pdf), Parallel Computing, 108 (2021). LLNL-JRNL-816235.
 

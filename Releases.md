@@ -23,9 +23,10 @@ Creating a release roughly involves the following: informing the other developer
 - [ ] Check regression tests.
   - [ ] machine-tux
   - [ ] machine-tux-spack
+  - [ ] machine-mac
   - [ ] machine-rztopaz
-  - [ ] machine-syrah
   - [ ] machine-lassen
+  - [ ] machine-tioga
 - [ ] Squash merge the PR.
 - [ ] Tag repository with release number: `git tag -a v2.11.0 -m "Release v2.11.0"`
 - [ ] Push tags to central repository: `git push --tags`

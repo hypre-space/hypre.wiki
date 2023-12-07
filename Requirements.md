@@ -24,6 +24,21 @@ To ease portability and maintenance, standards are used as much as possible (som
 * Fortran interface: F90
 * MPI-3 (most of the code is MPI-1; developers should minimize MPI feature use)
 
+### GPU support
+
+This section outlines the minimum requirements for GPU support to ensure optimal performance and compatibility in hypre.
+
+| Compiler    | Minimum version  | Tested versions     |
+|-------------|------------------|---------------------|
+| NVCC (CUDA) | 10.1.243         | 10.1.243, 12.0      |
+| HIPCC (ROCM)| 5.2              | 5.2                 |
+| ICX (SYCL)  | 2023.05.15.007   | 2023.05.15.007      |
+
+Additional notes:
+* Always ensure that your system's software and drivers are up to date to avoid compatibility issues.
+* For detailed installation guides and troubleshooting, refer to the respective official documentation of CUDA, ROCm, or SYCL.
+* For optimal performance, consider using the latest hardware and software that exceed the minimum requirements.
+
 ### Other
 
 * ...

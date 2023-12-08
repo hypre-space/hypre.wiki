@@ -30,9 +30,9 @@ This section outlines the minimum requirements for GPU support to ensure optimal
 
 | Compiler    | Minimum version  | Tested versions     |
 |-------------|------------------|---------------------|
-| NVCC (CUDA) | 10.1.243         | 10.1.243, 12.0      |
-| HIPCC (ROCM)| 5.2              | 5.2                 |
-| ICX (SYCL)  | 2023.05.15.007   | 2023.05.15.007      |
+| nvcc (CUDA) | 10.1.243         | 10.1.243, 12.0      |
+| hipcc (ROCM)| 5.2              | 5.2                 |
+| icpx (SYCL) | 2023.1.0         | 2024.0.0            |
 
 Additional notes:
 * Always ensure that your system's software and drivers are up to date to avoid compatibility issues.

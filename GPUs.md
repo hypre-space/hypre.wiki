@@ -1,6 +1,39 @@
-Basic information on how to compile and run on GPUs can be found in the [Users Manual](https://hypre.readthedocs.io/en/latest/ch-misc.html#gpu-build).  This document is intended to provide additional details.
+### GPU support for solvers and preconditioners
+
+The table below lists which solvers and preconditioners in HYPRE are GPU-enabled. Note that not all options for each solver or preconditioner have been ported to run on GPUs. "N/A" indicates that a method is not accessible via the corresponding interface.
+
+#### Preconditioners
+
+| Preconditioner        | Struct Interface | SStruct Interface | IJ Interface |
+|-----------------------|------------------|-------------------|--------------|
+| **BoomerAMG**         | N/A              | Yes               | Yes          |
+| **MGR**               | N/A              | N/A               | Yes          |
+| **AMS**               | N/A              | N/A               | Yes          |
+| **ADS**               | N/A              | N/A               | Yes          |
+| **FSAI**              | N/A              | N/A               | Yes          |
+| **ILU**               | N/A              | N/A               | Yes          |
+| **Hybrid**            | N/A              | N/A               | Yes          |
+| **PFMG**              | Yes              | N/A               | N/A          |
+| **SMG**               | Yes              | N/A               | N/A          |
+| **Split**             | N/A              | Yes               | N/A          |
+| **ParaSails**         | N/A              | N/A               | No           |
+| **Euclid**            | N/A              | N/A               | No           |
+| **ParILUT**           | N/A              | N/A               | No           |
+
+#### Solvers
+
+| Solver                | Struct Interface | SStruct Interface | IJ Interface |
+|-----------------------|------------------|-------------------|--------------|
+| **PCG**               | Yes              | Yes               | Yes          |
+| **GMRES**             | Yes              | Yes               | Yes          |
+| **FlexGMRES**         | Yes              | Yes               | Yes          |
+| **LGMRES**            | Yes              | Yes               | Yes          |
+| **BiCGSTAB**          | Yes              | Yes               | Yes          |
 
 ### Memory locations and execution policies
+
+Basic information on how to compile and run on GPUs can be found in the [Users Manual](https://hypre.readthedocs.io/en/latest/ch-misc.html#gpu-build).  This document is intended to provide additional details.
+
 Hypre provides two user-level memory locations, `HYPRE_MEMORY_HOST` and `HYPRE_MEMORY_DEVICE`, where
 `HYPRE_MEMORY_HOST` is always the CPU memory while `HYPRE_MEMORY_DEVICE` can be mapped to different memory spaces based on the configure options of hypre. When built with `--with-cuda` or `--with-device-openmp`, `HYPRE_MEMORY_DEVICE` is the GPU device memory, and when built with additionally `--enable-unified-memory`, it is the GPU unified memory (UM). For a non-GPU build, `HYPRE_MEMORY_DEVICE` is also mapped to the CPU memory. The default memory location of hypre's matrix and vector objects is `HYPRE_MEMORY_DEVICE`, which can be changed by `HYPRE_SetMemoryLocation(...)`.
 

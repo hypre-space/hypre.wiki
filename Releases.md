@@ -27,6 +27,7 @@ Creating a release roughly involves the following: informing the other developer
   - [ ] machine-rztopaz
   - [ ] machine-lassen
   - [ ] machine-tioga
+  - [ ] machine-aurora
 - [ ] Squash merge the PR.
 - [ ] Tag repository with release number: `git tag -a v2.11.0 -m "Release v2.11.0"`
 - [ ] Push tags to central repository: `git push --tags`

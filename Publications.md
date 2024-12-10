@@ -1,3 +1,7 @@
+1. R. Falgout, R. Li, W. Mitchell, D. Osei-Kuffuor, V. Paludetto Magri, U. Yang, [On the Use of Algebraic Multigrid in Applications on High Performance Computers](pubs/Springer-2024-hypre.pdf), in Woodward, Yang, Martin (eds): Numerical Software Libraries and Their Impact on Scientific Applications, ICIAM 2023, Springer, to appear, 2025.
+
+1. H. Anzt, S. Balay, C. Balos, D. Garner, P. Ghysels, T. Kolev, X. Li, P. Luszczek, L. McInnes, S. Osborn, V. Reshniak, J. Willenbring, C. Woodward, U. Yang, [An Ecosystem of Numerical Libraries to Support and Accelerate Scientific Discoveries](pubs/Springer-2024-xSDK.pdf), in Woodward, Yang, Martin (eds): Numerical Software Libraries and Their Impact on Scientific Applications, ICIAM 2023, Springer, to appear, 2025.
+
 1. V.A.P. Magri, R.D. Falgout, and U.M. Yang, [A New SemiStructured Algebraic Multigrid Method](pubs/ssamg-2023.pdf), SIAM J. Sci. Comput., 45 (2023), pp. S439-S460. LLNL-JRNL-834288.
 
 1. R.D. Falgout, R. Li, B. Sjogreen, U.M. Yang, and L. Wang, [Porting hypre to Heterogeneous Computer Architectures: Strategies and Experiences](pubs/porting-hypre-2021.pdf), Parallel Computing, 108 (2021). LLNL-JRNL-816235.

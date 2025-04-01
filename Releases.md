@@ -24,7 +24,7 @@ Creating a release roughly involves the following: informing the other developer
   - [ ] machine-tux
   - [ ] machine-tux-spack
   - [ ] machine-mac
-  - [ ] machine-rztopaz
+  - [ ] machine-rzhound
   - [ ] machine-lassen
   - [ ] machine-tioga
   - [ ] machine-aurora

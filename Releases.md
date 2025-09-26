@@ -49,12 +49,12 @@ Releases are deployable software iterations that can be packaged and published f
 * Click on "Update Release"
 
 #### Updating the hypre Spack package
-The hypre Spack package is located [here](https://github.com/spack/spack/blob/develop/var/spack/repos/builtin/packages/hypre/package.py). Once the release has been tagged, the Spack `checksum` command can be used to generate the new version information. This command fetches the available tarballs that were requested for a package and prints out a list of version commands ready to copy/paste into the package file. For a new version x.y.z, run the command:
+The hypre Spack package is located [here](https://github.com/spack/spack-packages/blob/develop/repos/spack_repo/builtin/packages/hypre/package.py). Once the release has been tagged, the Spack `checksum` command can be used to generate the new version information. This command fetches the available tarballs that were requested for a package and prints out a list of version commands ready to copy/paste into the package file. For a new version x.y.z, run the command:
 ```
 spack checksum hypre x.y.z
 ```
 
-The output is the version command that should be added to the list of available versions in the hypre Spack package, after the `develop` version. The recommended workflow is to use the GitHub Web Interface. From the [hypre Spack package](https://github.com/spack/spack/blob/develop/var/spack/repos/builtin/packages/hypre/package.py), click on "Edit this file" button (right of "Blame" button) to add the new version, update the commit information at the bottom of the page, then click "Propose changes" to create a new branch from you fork, then "Create pull request" to merge into Spack's develop branch. 
+The output is the version command that should be added to the list of available versions in the hypre Spack package, after the `develop` version. The recommended workflow is to use the GitHub Web Interface. From the [hypre Spack package](https://github.com/spack/spack-packages/blob/develop/repos/spack_repo/builtin/packages/hypre/package.py), click on "Edit this file" button (right of "Blame" button) to add the new version, update the commit information at the bottom of the page, then click "Propose changes" to create a new branch from you fork, then "Create pull request" to merge into Spack's develop branch. 
 
 Optionally if there are any changes to the configure options in the release like new options that should be included within the Spack build or any deprecations of configure options, this is a good time to update the hypre Spack package in a separate PR from the version addition update (as there should be more testing done with changes to the Spack build).
 

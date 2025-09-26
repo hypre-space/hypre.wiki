@@ -8,6 +8,7 @@ Welcome to the hypre wiki!
 * [Releases](Releases)
 * [Coding Style](Coding-Style)
 * [Requirements](Requirements)
+* [Mixed Precision](Mixed-Precision)
 
 ### For Users and Collaborators
 

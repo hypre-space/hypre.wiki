@@ -18,7 +18,7 @@ If the error file is not empty, it will contain information about the errors pro
 
 ## Starting from the top
 
-The main test script is `machine-tux.sh`. As the name indicates, this contains all of the tests that are run on our tux machines every night. It can be run manually as follows, but note that it may not run correctly on all developer platforms because of differences in hardware, operating systems, compiler versions, etc. (inform the project leader if the script does not run correctly on your machine):
+The main test script for pure CPU builds of hypre is `machine-tux.sh`. As the name indicates, this contains all of the tests that are run on our tux (Linux x86-64) machines every night. It can be run manually as follows, but note that it may not run correctly on all developer platforms because of differences in hardware, operating systems, compiler versions, etc. (inform the project leader if the script does not run correctly on your machine):
 
     test.sh machine-tux.sh ../src
 
@@ -38,6 +38,21 @@ To check the results, look at the error files as before:
 
 Cleaning up the output can be done with the `src/test/cleantest.sh` script.
 
-## Running on LC machines with GPU
-### lassen and tioga
-To pass the tests, run `runtest.sh` with `-save lassen` on lassen. It is also recommended to add `-mpibind` to make the runs faster. For the main test script `machine-lassen.sh`, it is important to make sure to run on **exactly 4** nodes. Consider using the script [lassen.sh](https://github.com/hypre-space/hypre/wiki/files/lassen.sh) to submit the job. The regression tests on tioga require **2 nodes**. Run with submitting [tioga.sh](https://github.com/hypre-space/hypre/wiki/files/tioga.sh)
+## Running on machines with GPU
+
+Follow these updated guidelines to execute tests across the available clusters.
+
+#### **Matrix** (4x NVIDIA H100)
+* **Node Requirement:** Exactly **1 node**.
+* **Command:** Execute `runtest.sh` using the `-save matrix` flag.
+* **Submission:** Use the [matrix.sh](https://github.com/user-attachments/files/25076947/matrix.sh) script to submit your jobs.
+
+#### **Tioga** (4x AMD MI250X)
+* **Node Requirement:** Exactly **2 nodes**.
+* **Command:** Execute `runtest.sh` using the `-save tioga` flag.
+* **Submission:** Submit your jobs using the [tioga.sh](https://github.com/hypre-space/hypre/wiki/files/tioga.sh) script.
+
+#### **Aurora** (6x Intel GPU Max 1550)
+* **Node Requirement:** Exactly **1 node**.
+* **Command:** Execute `runtest.sh` using the `-save aurora` flag.
+* **Submission:** Use the dedicated Aurora script [aurora.sh](https://github.com/user-attachments/files/25076950/aurora.sh).

@@ -32,6 +32,20 @@ It is preferred that variables be named as follows so that it is easy to disting
 lower_case_with_underscores
 ```
 
+### Functions
+Function parameters should be ordered as: *input*, *input/output*, *output*.  One exception is that hypre object names should always appear first in the argument list.  For example, a routine for setting the coefficients of a matrix object should look like as follows, even though `matrix_object` is an *input/output* parameter:
+```
+HYPRE_SetMatrixCoeffs(matrix_object, ...)
+```
+Functions should have integer return values to indicate error codes.
+
+### Comments
+Either of the following comment types may be used in hypre:
+```
+/* Original way to do comments in hypre */
+// This newer style is also okay
+```
+
 ### Device Function and GPU Kernel Naming Conventions
 All device-related functions and GPU kernels must follow a standardized naming convention. This helps developers quickly identify the execution context (host vs device vs kernel) and the role of each function.
 
@@ -57,20 +71,6 @@ hypre_GPUKernelFoo
 ```
 - GPUKernel clearly identifies the function as a GPU kernel.
 - Foo describes the computation performed by the kernel.
-
-### Functions
-Function parameters should be ordered as: *input*, *input/output*, *output*.  One exception is that hypre object names should always appear first in the argument list.  For example, a routine for setting the coefficients of a matrix object should look like as follows, even though `matrix_object` is an *input/output* parameter:
-```
-HYPRE_SetMatrixCoeffs(matrix_object, ...)
-```
-Functions should have integer return values to indicate error codes.
-
-### Comments
-Either of the following comment types may be used in hypre:
-```
-/* Original way to do comments in hypre */
-// This newer style is also okay
-```
 
 ### Fortran
 Fortran 90/95 limits function names to 31 characters and this is the current practice in hypre's Fortran interface.  The last argument in Fortran interface functions should be an integer error code.

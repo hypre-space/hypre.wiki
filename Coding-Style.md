@@ -32,6 +32,32 @@ It is preferred that variables be named as follows so that it is easy to disting
 lower_case_with_underscores
 ```
 
+### Device Function and GPU Kernel Naming Conventions
+All device-related functions and GPU kernels must follow a standardized naming convention. This helps developers quickly identify the execution context (host vs device vs kernel) and the role of each function.
+
+#### Device Functions
+Device-level functions and host-callable wrappers for device functions should follow the pattern:
+```
+hypre_FooDevice[_vN]
+```
+- Foo describes the operation being performed.
+- Device indicates that the function operates on GPUs.
+- _vN (optional) denotes a version or variant of the implementation.
+
+Keep naming consistent between device functions and their corresponding host functions, i.e.,
+```
+hypre_FooHost
+hypre_FooDevice
+```
+
+#### GPU Kernels
+GPU kernels should follow the pattern:
+```
+hypre_GPUKernelFoo
+```
+- GPUKernel clearly identifies the function as a GPU kernel.
+- Foo describes the computation performed by the kernel.
+
 ### Functions
 Function parameters should be ordered as: *input*, *input/output*, *output*.  One exception is that hypre object names should always appear first in the argument list.  For example, a routine for setting the coefficients of a matrix object should look like as follows, even though `matrix_object` is an *input/output* parameter:
 ```

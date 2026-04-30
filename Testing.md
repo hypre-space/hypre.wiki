@@ -45,7 +45,7 @@ Follow these updated guidelines to execute tests across the available clusters.
 #### **Matrix** (4x NVIDIA H100)
 * **Node Requirement:** Exactly **1 node**.
 * **Command:** Execute `runtest.sh` using the `-save matrix` flag.
-* **Submission:** Use the [matrix.sh](https://github.com/user-attachments/files/25076947/matrix.sh) script to submit your jobs.
+* **Submission:** Use the [matrix.sh](https://github.com/hypre-space/hypre/wiki/files/matrix.sh) script to submit your jobs.
 
 #### **Tioga** (4x AMD MI250X)
 * **Node Requirement:** Exactly **2 nodes**.
@@ -55,4 +55,4 @@ Follow these updated guidelines to execute tests across the available clusters.
 #### **Aurora** (6x Intel GPU Max 1550)
 * **Node Requirement:** Exactly **1 node**.
 * **Command:** Execute `runtest.sh` using the `-save aurora` flag.
-* **Submission:** Use the dedicated Aurora script [aurora.sh](https://github.com/user-attachments/files/25076950/aurora.sh).
+* **Submission:** Use the dedicated Aurora script [aurora.sh](https://github.com/hypre-space/hypre/wiki/files/aurora.sh).

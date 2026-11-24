@@ -1,6 +1,8 @@
-1. R.D. Falgout, M. Lecouvez, P. Ramet, and C. Richefort, [Toward an Algebraic Multigrid Method for the Indefinite Helmholtz Equation](https://cea.hal.science/cea-04620991/), SIAM J. Sci. Comput. (to appear). LLNL-JRNL-865914.
+1. R.D. Falgout, R. Li, V.A.P. Magri, W. Mitchell, and U.M. Yang, [Redesigning hypre's stencil-based structured and semi-structured components](pubs/sstruct-2026-hypre-redesign.pdf). (submitted). LLNL-JRNL-2026097.
 
-1. R. Falgout, R. Li, W. Mitchell, D. Osei-Kuffuor, V. Paludetto Magri, U. Yang, [On the Use of Algebraic Multigrid in Applications on High Performance Computers](pubs/Springer-2024-hypre.pdf), in Woodward, Yang, Martin (eds): Numerical Software Libraries and Their Impact on Scientific Applications, ICIAM 2023, Springer, to appear, 2025.
+1. R.D. Falgout, M. Lecouvez, P. Ramet, and C. Richefort, [Toward an Algebraic Multigrid Method for the Indefinite Helmholtz Equation](https://cea.hal.science/cea-04620991/), SIAM J. Sci. Comput. (2025), pp. S285-S310. LLNL-JRNL-865914.
+
+1. R. Falgout, R. Li, W. Mitchell, D. Osei-Kuffuor, V.A.P. Magri, and U. Yang, [On the Use of Algebraic Multigrid in Applications on High Performance Computers](pubs/Springer-2024-hypre.pdf), in Woodward, Yang, Martin (eds): Numerical Software Libraries and Their Impact on Scientific Applications, ICIAM 2023, Springer Nature (2027), pp. 53-68.
 
 1. H. Anzt, S. Balay, C. Balos, D. Garner, P. Ghysels, T. Kolev, X. Li, P. Luszczek, L. McInnes, S. Osborn, V. Reshniak, J. Willenbring, C. Woodward, U. Yang, [An Ecosystem of Numerical Libraries to Support and Accelerate Scientific Discoveries](pubs/Springer-2024-xSDK.pdf), in Woodward, Yang, Martin (eds): Numerical Software Libraries and Their Impact on Scientific Applications, ICIAM 2023, Springer, to appear, 2025.
 
